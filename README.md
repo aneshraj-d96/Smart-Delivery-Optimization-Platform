@@ -98,7 +98,7 @@ Interactive dashboard for real-time delivery insights:
 - 📍 Filters by region, mode, and weather  
 - 📊 Delay forecasting and performance benchmarking  
 
-![Streamlit Preview](https://image2url.com/images/1755865741864-8a1e5486-757e-4da9-a647-acc1092bbfde.png)  
+![Streamlit Preview](https://image2url.com/images/1755866398009-23f65731-7041-477f-89c6-684076d558f9.png)  
 ![Streamlit Preview](https://image2url.com/images/1755865876335-ca16e11e-f9c5-44d6-b1cf-942dfe3aa2d0.png)  
 ![Streamlit Preview](https://image2url.com/images/1755865894955-4a17a163-246c-4c03-91f3-929a2f195cfc.png)  
 ![Streamlit Preview](https://image2url.com/images/1755865917370-8c7b1e27-f5f7-49d6-ae9e-4571674420bd.png)
